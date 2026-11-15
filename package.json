@@ -1,0 +1,17 @@
+{
+  "name": "scrub-for-ai-engine",
+  "version": "1.1.0",
+  "description": "Replaces personal data and secrets in text with numbered placeholders, and puts them back. The engine of the Scrub for AI browser extension.",
+  "main": "sfa-engine.js",
+  "bin": { "scrub-for-ai": "cli.js" },
+  "files": ["sfa-engine.js", "cli.js", "LICENSE", "README.md"],
+  "scripts": {
+    "test": "node test/engine.test.js && node test/cli.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["pii", "redact", "anonymize", "pseudonymize", "secrets", "privacy", "ai", "chatgpt", "claude", "placeholders", "iban", "bsn"],
+  "homepage": "https://dehumanize.eu/scrub-for-ai/",
+  "repository": { "type": "git", "url": "git+https://github.com/DehumanizeAudio/scrub-for-ai-engine.git" },
+  "bugs": { "url": "https://github.com/DehumanizeAudio/scrub-for-ai-engine/issues" },
+  "license": "MIT"
+}
