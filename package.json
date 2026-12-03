@@ -10,7 +10,7 @@
   },
   "engines": { "node": ">=18" },
   "keywords": ["pii", "redact", "anonymize", "pseudonymize", "secrets", "privacy", "ai", "chatgpt", "claude", "placeholders", "iban", "bsn"],
-  "homepage": "https://dehumanize.eu/scrub-for-ai/",
+  "homepage": "https://muteware.com/scrub-for-ai/",
   "repository": { "type": "git", "url": "git+https://github.com/DehumanizeAudio/scrub-for-ai-engine.git" },
   "bugs": { "url": "https://github.com/DehumanizeAudio/scrub-for-ai-engine/issues" },
   "license": "MIT"

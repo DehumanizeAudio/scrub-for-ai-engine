@@ -1,10 +1,10 @@
 # Scrub for AI engine
 
-The detection engine behind [Scrub for AI](https://dehumanize.eu/scrub-for-ai/), a browser extension that replaces personal data and secrets in text with numbered placeholders before you paste it into an AI chat, and puts the real values back in the answer.
+The detection engine behind [Scrub for AI](https://muteware.com/scrub-for-ai/), a browser extension that replaces personal data and secrets in text with numbered placeholders before you paste it into an AI chat, and puts the real values back in the answer.
 
 This repository holds the engine exactly as it ships: one JavaScript file with no dependencies, no browser APIs and no network access. It is public so you can read what the extension looks for, run it on your own text and report what it misses.
 
-You can try it without installing anything at [dehumanize.eu/scrub](https://dehumanize.eu/scrub/). That page runs this same file in your browser.
+You can try it without installing anything at [muteware.com/scrub](https://muteware.com/scrub/). That page runs this same file in your browser.
 
 ## Example
 
@@ -115,13 +115,13 @@ The tests need Node 18 or newer and nothing else.
 
 ## How this relates to the extension
 
-`sfa-engine.js` is byte for byte the file `lib/sfa-engine.js` in the published extension and the file that [dehumanize.eu/scrub](https://dehumanize.eu/scrub/) loads.
+`sfa-engine.js` is byte for byte the file `lib/sfa-engine.js` in the published extension and the file that [muteware.com/scrub](https://muteware.com/scrub/) loads.
 
 | Extension version | SHA-256 of `sfa-engine.js` |
 | --- | --- |
 | 1.1.0 | `c313fc1e4ef55094514e2236306ea61d46e6e27988df10b1c52e0d906f1a6c85` |
 
-You can check this yourself: download [dehumanize.eu/assets/sfa-engine.js](https://dehumanize.eu/assets/sfa-engine.js) and compare the checksum.
+You can check this yourself: download [muteware.com/assets/sfa-engine.js](https://muteware.com/assets/sfa-engine.js) and compare the checksum.
 
 The rest of the extension, such as the popup, Paste Guard and the file scrubber, is not in this repository.
 
@@ -129,7 +129,7 @@ The rest of the extension, such as the popup, Paste Guard and the file scrubber,
 
 If the engine misses something it should catch, or replaces something it should leave alone, please open an issue with a short example. Use made up values, never real personal data or working keys.
 
-For anything you would rather not post in public, write to support@dehumanize.eu.
+For anything you would rather not post in public, write to support@muteware.com.
 
 ## Licence
 
